@@ -1,0 +1,40 @@
+{
+    "name": "libfreeaptx",
+    "Format": [
+        "APTX"
+    ],
+    "version": "1.0.0",
+    "description": "aptX and aptX HD (Bluetooth A2DP) audio decoder",
+    "filters": [
+        "aptxdec"
+    ],
+    "help": "This filter decodes raw aptX and aptX HD audio (.aptx, .aptxhd), the Bluetooth A2DP codecs, using libfreeaptx, to 24-bit stereo. Raw aptX carries no header: the variant is detected from the data, the sample rate defaults to 48 kHz.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/libfreeaptx",
+    "filter_source": {
+        "aptxdec": "dec_aptx.c"
+    },
+    "extension": {
+        "aptx": "audio",
+        "aptxhd": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "under-review",
+        "note": "aptX, aptX HD: Qualcomm (APT) Bluetooth codecs",
+        "checked": "2026-12-09"
+    }
+}
